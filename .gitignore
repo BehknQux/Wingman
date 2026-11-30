@@ -1,0 +1,5 @@
+test/test_*.txt
+*.log
+*.zip
+.DS_Store
+Thumbs.db
